@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI 网页摘要助手</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #6b7280;
+      font-size: 15px;
+      margin-bottom: 48px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+    .lang-switch a {
+      padding: 6px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      text-decoration: none;
+      background: #e5e7eb;
+      color: #374151;
+      font-weight: 500;
+    }
+    .lang-switch a.active {
+      background: #8b5cf6;
+      color: white;
+    }
+    section {
+      background: white;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+      border: 1px solid #e5e7eb;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 .icon { font-size: 20px; }
+    p { color: #4b5563; font-size: 15px; margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; color: #4b5563; font-size: 15px; }
+    ul li { margin-bottom: 6px; }
+    .highlight {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+      padding: 16px 20px;
+      color: #166534;
+      font-size: 14px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .highlight-icon { font-size: 18px; flex-shrink: 0; }
+    .en-section { display: none; }
+    footer {
+      text-align: center;
+      color: #9ca3af;
+      font-size: 13px;
+      margin-top: 48px;
+    }
+    a { color: #8b5cf6; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="badge">🔒 Privacy Policy</div>
+  <h1>隐私政策</h1>
+  <p class="subtitle">最后更新：2026年3月 · Last updated: March 2026</p>
+
+  <div class="lang-switch">
+    <a href="#" class="active" onclick="showLang('zh')">中文</a>
+    <a href="#" onclick="showLang('en')">English</a>
+  </div>
+
+  <!-- 中文 -->
+  <div id="zh">
+    <div class="highlight">
+      <span class="highlight-icon">✅</span>
+      <span><strong>核心承诺：</strong>本插件不收集、不存储、不上传任何用户个人数据。您的 API Key 仅保存在您本地浏览器中，不会经过任何中间服务器。</span>
+    </div>
+
+    <section>
+      <h2><span class="icon">🔑</span> API Key 使用</h2>
+      <ul>
+        <li>您填写的 API Key 仅保存在 Chrome 浏览器本地存储（chrome.storage.sync）中</li>
+        <li>插件直接使用您的 Key 向您选择的 AI 服务商发起请求</li>
+        <li>API Key 不会传输至插件开发者的任何服务器</li>
+        <li>开发者无法访问或获取您的 API Key</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">📄</span> 网页内容</h2>
+      <ul>
+        <li>点击"一键总结"时，插件读取当前网页的文本内容</li>
+        <li>该内容仅用于本次 AI 请求，不会被保存</li>
+        <li>内容直接发送给您选择的 AI 服务商（如 Kimi、OpenAI 等），不经过开发者服务器</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">🌐</span> 第三方服务</h2>
+      <p>您使用的 AI 服务商有各自的隐私政策，请参阅：</p>
+      <ul>
+        <li><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI 隐私政策</a></li>
+        <li><a href="https://www.anthropic.com/legal/privacy" target="_blank">Anthropic 隐私政策</a></li>
+        <li><a href="https://platform.moonshot.cn/docs/privacy" target="_blank">月之暗面（Kimi）隐私政策</a></li>
+        <li><a href="https://www.deepseek.com/privacy_policy" target="_blank">DeepSeek 隐私政策</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">📬</span> 联系方式</h2>
+      <p>如有隐私相关问题，欢迎通过以下方式联系：</p>
+      <p>GitHub: <a href="https://github.com/gyzhao666-tech/ai-summary-plugin" target="_blank">gyzhao666-tech/ai-summary-plugin</a></p>
+    </section>
+  </div>
+
+  <!-- English -->
+  <div id="en" class="en-section">
+    <div class="highlight">
+      <span class="highlight-icon">✅</span>
+      <span><strong>Core Promise:</strong> This extension does not collect, store, or transmit any personal data. Your API Key is stored only in your local browser and never passes through any intermediate server.</span>
+    </div>
+
+    <section>
+      <h2><span class="icon">🔑</span> API Key Usage</h2>
+      <ul>
+        <li>Your API Key is stored only in your local Chrome browser storage (chrome.storage.sync)</li>
+        <li>The extension uses your Key to send requests directly to your chosen AI provider</li>
+        <li>Your API Key is never transmitted to the developer's servers</li>
+        <li>The developer cannot access or retrieve your API Key</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">📄</span> Page Content</h2>
+      <ul>
+        <li>When you click "Summarize", the extension reads the current page's text content</li>
+        <li>This content is used only for the current AI request and is not saved</li>
+        <li>Content is sent directly to your chosen AI provider, not through the developer's servers</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">🌐</span> Third-party Services</h2>
+      <p>AI providers you use have their own privacy policies:</p>
+      <ul>
+        <li><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a></li>
+        <li><a href="https://www.anthropic.com/legal/privacy" target="_blank">Anthropic Privacy Policy</a></li>
+        <li><a href="https://www.deepseek.com/privacy_policy" target="_blank">DeepSeek Privacy Policy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="icon">📬</span> Contact</h2>
+      <p>For privacy-related questions:</p>
+      <p>GitHub: <a href="https://github.com/gyzhao666-tech/ai-summary-plugin" target="_blank">gyzhao666-tech/ai-summary-plugin</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 AI 网页摘要助手 · All rights reserved</p>
+  </footer>
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('zh').style.display = lang === 'zh' ? 'block' : 'none';
+  document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+  document.querySelectorAll('.lang-switch a').forEach((a, i) => {
+    a.classList.toggle('active', (lang === 'zh' && i === 0) || (lang === 'en' && i === 1));
+  });
+  return false;
+}
+</script>
+</body>
+</html>
